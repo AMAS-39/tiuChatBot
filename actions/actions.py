@@ -54,7 +54,18 @@ personality_examples = {
     "I love chemistry and medicine": "Pharmacy",
     "I want to work with teeth and oral health": "Dentistry",
     "I'm good with numbers and accounting": "Accounting",
-    "I'm interested in global trade": "International Trade and Logistics"
+    "I'm interested in global trade": "International Trade and Logistics",
+    "I love mathematics and teaching": "Mathematics Education",
+    "I enjoy physics and explaining concepts": "Physics Education",
+    "I'm interested in information technology": "Information Technology",
+    "I love medical laboratory work": "Medical Analysis",
+    "I'm fascinated by aviation and flying": "Aviation Engineering",
+    "I love designing buildings and spaces": "Architectural Engineering",
+    "I enjoy infrastructure and construction": "Civil Engineering",
+    "I'm creative and love interior design": "Interior Design Engineering",
+    "I love robotics and automation": "Mechatronics Engineering",
+    "I'm interested in oil and mining": "Petroleum & Mining Engineering",
+    "I love mapping and surveying": "Surveying and Geomatics Engineering"
 }
 
 personality_keys = list(personality_examples.keys())
@@ -89,7 +100,27 @@ def find_department_info(department_name):
         "cs": "Computer Engineering",
         "computer": "Computer Engineering",
         "tech": "Computer Engineering",
-        "technology": "Computer Engineering"
+        "technology": "Computer Engineering",
+        "math education": "Mathematics Education",
+        "mathematics education": "Mathematics Education",
+        "physics education": "Physics Education",
+        "medical analysis": "Medical Analysis",
+        "aviation": "Aviation Engineering",
+        "aviation engineering": "Aviation Engineering",
+        "architectural": "Architectural Engineering",
+        "architectural engineering": "Architectural Engineering",
+        "civil": "Civil Engineering",
+        "civil engineering": "Civil Engineering",
+        "interior design": "Interior Design Engineering",
+        "interior design engineering": "Interior Design Engineering",
+        "mechatronics": "Mechatronics Engineering",
+        "mechatronics engineering": "Mechatronics Engineering",
+        "petroleum": "Petroleum & Mining Engineering",
+        "petroleum & mining": "Petroleum & Mining Engineering",
+        "petroleum & mining engineering": "Petroleum & Mining Engineering",
+        "surveying": "Surveying and Geomatics Engineering",
+        "surveying and geomatics": "Surveying and Geomatics Engineering",
+        "surveying and geomatics engineering": "Surveying and Geomatics Engineering"
     }
     
     # Check if we need to map the department name

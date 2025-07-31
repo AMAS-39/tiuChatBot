@@ -116,6 +116,17 @@ nlu:
       - Tell me about [Computer Education](department)
       - I'm interested in [Biology Education](department)
       - What is [English Language Teaching](department)?
+      - Tell me about [Mathematics Education](department)
+      - What is [Physics Education](department) like?
+      - I want to know about [Information Technology](department)
+      - Tell me about [Medical Analysis](department)
+      - What is [Aviation Engineering](department) like?
+      - Tell me about [Architectural Engineering](department)
+      - I'm interested in [Civil Engineering](department)
+      - What is [Interior Design Engineering](department)?
+      - Tell me about [Mechatronics Engineering](department)
+      - What is [Petroleum & Mining Engineering](department) like?
+      - Tell me about [Surveying and Geomatics Engineering](department)
       - Tell me about IT
       - What is Information Technology like?
       - I want to know about IT
@@ -141,6 +152,17 @@ nlu:
       - What can I do after [Finance and Banking](department)?
       - What are the career options for [International Relations](department)?
       - What jobs are available after [International Trade](department)?
+      - What can I become after studying [Mathematics Education](department)?
+      - What careers are available for [Physics Education](department) graduates?
+      - What jobs can I get with [Information Technology](department)?
+      - What can I do after [Medical Analysis](department)?
+      - What careers are available after [Aviation Engineering](department)?
+      - What jobs can I get with [Architectural Engineering](department)?
+      - What can I become after [Civil Engineering](department)?
+      - What careers are available for [Interior Design Engineering](department)?
+      - What jobs can I get with [Mechatronics Engineering](department)?
+      - What can I do after [Petroleum & Mining Engineering](department)?
+      - What careers are available after [Surveying and Geomatics Engineering](department)?
       - What can I become after graduation?
       - What are the future opportunities?
       - What will I do after this degree?
@@ -162,6 +184,17 @@ nlu:
       - What courses are in [Finance and Banking](department)?
       - What will I learn in [International Relations](department)?
       - What subjects are in [International Trade](department)?
+      - What courses will I study in [Mathematics Education](department)?
+      - What subjects are taught in [Physics Education](department)?
+      - What will I learn in [Information Technology](department)?
+      - What courses are in [Medical Analysis](department)?
+      - What subjects do [Aviation Engineering](department) students take?
+      - What courses are offered in [Architectural Engineering](department)?
+      - What will I study in [Civil Engineering](department)?
+      - What subjects are in [Interior Design Engineering](department)?
+      - What courses are in [Mechatronics Engineering](department)?
+      - What will I learn in [Petroleum & Mining Engineering](department)?
+      - What subjects are in [Surveying and Geomatics Engineering](department)?
       - What is the curriculum like?
       - What topics are covered?
       - What will I study?
@@ -179,6 +212,17 @@ nlu:
       - What do I need to apply for [Finance and Banking](department)?
       - What are the requirements for [International Relations](department)?
       - What do I need for [International Trade](department)?
+      - What are the requirements for [Mathematics Education](department)?
+      - Do I need specific qualifications for [Physics Education](department)?
+      - What grades do I need for [Information Technology](department)?
+      - What are the entry criteria for [Medical Analysis](department)?
+      - What do I need to apply for [Aviation Engineering](department)?
+      - What are the admission requirements for [Architectural Engineering](department)?
+      - What qualifications do I need for [Civil Engineering](department)?
+      - What are the requirements for [Interior Design Engineering](department)?
+      - What do I need to apply for [Mechatronics Engineering](department)?
+      - What are the requirements for [Petroleum & Mining Engineering](department)?
+      - What do I need for [Surveying and Geomatics Engineering](department)?
       - What are the admission criteria?
       - What grades do I need?
       - What documents are required?
@@ -196,6 +240,17 @@ nlu:
       - Where do [Finance and Banking](department) students intern?
       - What internship opportunities are there for [International Relations](department)?
       - Do [International Trade](department) students have internships?
+      - Where do [Mathematics Education](department) students intern?
+      - What internship opportunities are there for [Physics Education](department)?
+      - Do [Information Technology](department) students have internships?
+      - What internships are available for [Medical Analysis](department)?
+      - Where do [Aviation Engineering](department) students intern?
+      - What internship opportunities are there for [Architectural Engineering](department)?
+      - Do [Civil Engineering](department) students do internships?
+      - What internships are available for [Interior Design Engineering](department)?
+      - Where do [Mechatronics Engineering](department) students intern?
+      - What internship opportunities are there for [Petroleum & Mining Engineering](department)?
+      - Do [Surveying and Geomatics Engineering](department) students have internships?
       - Is internship mandatory?
       - How long is the internship period?
       - What companies offer internships?
@@ -213,6 +268,17 @@ nlu:
       - What do I need to graduate from [Finance and Banking](department)?
       - What are the graduation requirements for [International Relations](department)?
       - Do I need a thesis for [International Trade](department)?
+      - Do I have to do a graduation project for [Mathematics Education](department)?
+      - What are the graduation requirements for [Physics Education](department)?
+      - Is there a thesis requirement for [Information Technology](department)?
+      - What do I need to graduate from [Medical Analysis](department)?
+      - What are the graduation criteria for [Aviation Engineering](department)?
+      - Do I need a final project for [Architectural Engineering](department)?
+      - What are the graduation requirements for [Civil Engineering](department)?
+      - Is there a capstone project for [Interior Design Engineering](department)?
+      - What do I need to graduate from [Mechatronics Engineering](department)?
+      - What are the graduation requirements for [Petroleum & Mining Engineering](department)?
+      - Do I need a thesis for [Surveying and Geomatics Engineering](department)?
       - What do I need to graduate?
       - Is there a final project?
       - Do I need to defend my thesis?
@@ -230,6 +296,17 @@ nlu:
       - What are the elective requirements for [Finance and Banking](department)?
       - Can I choose electives in [International Relations](department)?
       - What elective options are there for [International Trade](department)?
+      - Can I take elective courses in [Mathematics Education](department)?
+      - What elective options are available for [Physics Education](department)?
+      - How many electives can I choose in [Information Technology](department)?
+      - Are there optional courses in [Medical Analysis](department)?
+      - Can I customize my curriculum in [Aviation Engineering](department)?
+      - What additional courses can I take in [Architectural Engineering](department)?
+      - Are there specialization tracks in [Civil Engineering](department)?
+      - Can I take courses from other departments in [Interior Design Engineering](department)?
+      - What are the elective requirements for [Mechatronics Engineering](department)?
+      - Can I choose electives in [Petroleum & Mining Engineering](department)?
+      - What elective options are there for [Surveying and Geomatics Engineering](department)?
       - Can I take elective courses?
       - What optional courses are available?
       - How do I choose my electives?
@@ -247,6 +324,17 @@ nlu:
       - What degree do [Finance and Banking](department) students receive?
       - What is the degree title for [International Relations](department)?
       - What qualification will I get from [International Trade](department)?
+      - What degree will I get from [Mathematics Education](department)?
+      - What type of degree is [Physics Education](department)?
+      - What is the degree title for [Information Technology](department)?
+      - What qualification will I receive from [Medical Analysis](department)?
+      - What degree do [Aviation Engineering](department) students get?
+      - What is the degree name for [Architectural Engineering](department)?
+      - What type of degree is [Civil Engineering](department)?
+      - What qualification will I get from [Interior Design Engineering](department)?
+      - What degree do [Mechatronics Engineering](department) students receive?
+      - What is the degree title for [Petroleum & Mining Engineering](department)?
+      - What qualification will I receive from [Surveying and Geomatics Engineering](department)?
       - What degree will I receive?
       - What type of degree is this?
       - What qualification will I get?
@@ -297,6 +385,17 @@ nlu:
       - What facilities are there for [Finance and Banking](department)?
       - What labs are available for [International Relations](department)?
       - What facilities do [International Trade](department) students use?
+      - What facilities are available for [Mathematics Education](department)?
+      - What labs do [Physics Education](department) students have access to?
+      - What facilities are there for [Information Technology](department)?
+      - What labs are available for [Medical Analysis](department)?
+      - What facilities do [Aviation Engineering](department) students use?
+      - What labs are there for [Architectural Engineering](department)?
+      - What facilities are available for [Civil Engineering](department)?
+      - What labs do [Interior Design Engineering](department) students have?
+      - What facilities are there for [Mechatronics Engineering](department)?
+      - What labs are available for [Petroleum & Mining Engineering](department)?
+      - What facilities do [Surveying and Geomatics Engineering](department) students use?
       - What facilities are available?
       - What labs do students have access to?
       - What equipment is available?
@@ -314,6 +413,17 @@ nlu:
       - How do I apply for [Finance and Banking](department)?
       - What tips do you have for [International Relations](department)?
       - How should I prepare for [International Trade](department) application?
+      - How do I apply for [Mathematics Education](department)?
+      - What tips do you have for applying to [Physics Education](department)?
+      - How should I prepare for [Information Technology](department) application?
+      - What advice do you have for [Medical Analysis](department) application?
+      - How do I apply for [Aviation Engineering](department)?
+      - What tips do you have for [Architectural Engineering](department) application?
+      - How should I prepare for [Civil Engineering](department)?
+      - What advice do you have for [Interior Design Engineering](department) application?
+      - How do I apply for [Mechatronics Engineering](department)?
+      - What tips do you have for [Petroleum & Mining Engineering](department) application?
+      - How should I prepare for [Surveying and Geomatics Engineering](department)?
       - How do I apply?
       - What tips do you have for application?
       - What advice do you have for applying?
@@ -331,6 +441,17 @@ nlu:
       - What activities are there for [Finance and Banking](department) students?
       - What extracurriculars are available for [International Relations](department)?
       - What clubs can [International Trade](department) students join?
+      - What extracurricular activities are available for [Mathematics Education](department)?
+      - What clubs can [Physics Education](department) students join?
+      - What activities are there for [Information Technology](department) students?
+      - What extracurriculars are available for [Medical Analysis](department)?
+      - What clubs can [Aviation Engineering](department) students join?
+      - What activities are there for [Architectural Engineering](department) students?
+      - What extracurriculars are available for [Civil Engineering](department)?
+      - What clubs can [Interior Design Engineering](department) students join?
+      - What activities are there for [Mechatronics Engineering](department) students?
+      - What extracurriculars are available for [Petroleum & Mining Engineering](department)?
+      - What clubs can [Surveying and Geomatics Engineering](department) students join?
       - What extracurricular activities are available?
       - What clubs can students join?
       - What activities are there?
@@ -348,6 +469,17 @@ nlu:
       - I need help understanding [Finance and Banking](department)
       - I have questions about [International Relations](department)
       - Can you help me understand [International Trade](department)?
+      - I have questions about [Mathematics Education](department)
+      - Can you answer my questions about [Physics Education](department)?
+      - I need help understanding [Information Technology](department)
+      - I have questions about [Medical Analysis](department)
+      - Can you help me understand [Aviation Engineering](department)?
+      - I need information about [Architectural Engineering](department)
+      - I have questions about [Civil Engineering](department)
+      - Can you answer my questions about [Interior Design Engineering](department)?
+      - I need help understanding [Mechatronics Engineering](department)
+      - I have questions about [Petroleum & Mining Engineering](department)
+      - Can you help me understand [Surveying and Geomatics Engineering](department)?
       - I have questions about this department
       - Can you help me understand this program?
       - I need more information

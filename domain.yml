@@ -84,7 +84,7 @@ responses:
     - text: "I'm not sure I understood. Could you rephrase your question about TIU departments?"
 
   utter_ask_department:
-    - text: "Which department would you like to know about? I can help with Computer Engineering, Law, Pharmacy, Dentistry, Nursing, Accounting, Business and Management, Entrepreneurship and Marketing, Finance and Banking, International Relations and Diplomacy, International Trade and Logistics, Computer Education, Biology Education, and English Language Teaching."
+          - text: "Which department would you like to know about? I can help with Computer Engineering, Law, Pharmacy, Dentistry, Nursing, Accounting, Business and Management, Entrepreneurship and Marketing, Finance and Banking, International Relations and Diplomacy, International Trade and Logistics, Computer Education, Biology Education, English Language Teaching, Mathematics Education, Physics Education, Information Technology, Medical Analysis, Aviation Engineering, Architectural Engineering, Civil Engineering, Interior Design Engineering, Mechatronics Engineering, Petroleum & Mining Engineering, and Surveying and Geomatics Engineering."
 
   utter_ask_interest:
     - text: "What are your main interests? For example: technology, science, business, healthcare, law, international affairs, etc."
