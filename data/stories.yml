@@ -1,0 +1,164 @@
+version: "3.1"
+
+stories:
+  - story: greet and ask department info
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_department_info
+        entities:
+          - department: "Computer Engineering"
+      - slot_was_set:
+          - department: "Computer Engineering"
+      - action: action_get_department_info
+
+  - story: ask career outcomes
+    steps:
+      - intent: ask_career_outcomes
+        entities:
+          - department: "Law"
+      - slot_was_set:
+          - department: "Law"
+      - action: action_get_career_outcomes
+
+  - story: ask courses and subjects
+    steps:
+      - intent: ask_courses_subjects
+        entities:
+          - department: "Pharmacy"
+      - slot_was_set:
+          - department: "Pharmacy"
+      - action: action_get_courses_subjects
+
+  - story: ask requirements
+    steps:
+      - intent: ask_requirements
+        entities:
+          - department: "Dentistry"
+      - slot_was_set:
+          - department: "Dentistry"
+      - action: action_get_requirements
+
+  - story: ask internships
+    steps:
+      - intent: ask_internships
+        entities:
+          - department: "Nursing"
+      - slot_was_set:
+          - department: "Nursing"
+      - action: action_get_internships
+
+  - story: ask graduation requirements
+    steps:
+      - intent: ask_graduation
+        entities:
+          - department: "Accounting"
+      - slot_was_set:
+          - department: "Accounting"
+      - action: action_get_graduation
+
+  - story: ask electives
+    steps:
+      - intent: ask_electives
+        entities:
+          - department: "Business and Management"
+      - slot_was_set:
+          - department: "Business and Management"
+      - action: action_get_electives
+
+  - story: ask degree info
+    steps:
+      - intent: ask_degree_info
+        entities:
+          - department: "Finance and Banking"
+      - slot_was_set:
+          - department: "Finance and Banking"
+      - action: action_get_degree_info
+
+  - story: department comparison
+    steps:
+      - intent: ask_department_comparison
+        entities:
+          - department: "Computer Engineering"
+          - department: "Computer Education"
+      - action: action_compare_departments
+
+  - story: personality matching
+    steps:
+      - intent: ask_personality_match
+        entities:
+          - interest: "technology"
+      - slot_was_set:
+          - interest: "technology"
+      - action: action_personality_match
+
+  - story: ask facilities
+    steps:
+      - intent: ask_facilities
+        entities:
+          - department: "Computer Engineering"
+      - slot_was_set:
+          - department: "Computer Engineering"
+      - action: action_get_facilities
+
+  - story: ask application tips
+    steps:
+      - intent: ask_application_tips
+        entities:
+          - department: "Law"
+      - slot_was_set:
+          - department: "Law"
+      - action: action_get_application_tips
+
+  - story: ask extracurriculars
+    steps:
+      - intent: ask_extracurriculars
+        entities:
+          - department: "Pharmacy"
+      - slot_was_set:
+          - department: "Pharmacy"
+      - action: action_get_extracurriculars
+
+  - story: ask FAQ
+    steps:
+      - intent: ask_faq
+        entities:
+          - department: "Dentistry"
+      - slot_was_set:
+          - department: "Dentistry"
+      - action: action_get_faq
+
+  - story: out of scope
+    steps:
+      - intent: out_of_scope
+      - action: utter_out_of_scope
+
+  - story: bot challenge
+    steps:
+      - intent: bot_challenge
+      - action: utter_bot_challenge
+
+  - story: goodbye
+    steps:
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - story: mood great
+    steps:
+      - intent: mood_great
+      - action: utter_mood_great
+
+  - story: mood unhappy
+    steps:
+      - intent: mood_unhappy
+      - action: utter_mood_unhappy
+
+  - story: affirm
+    steps:
+      - intent: affirm
+      - action: utter_affirm
+
+  - story: deny
+    steps:
+      - intent: deny
+      - action: utter_deny

@@ -1,0 +1,369 @@
+version: "3.1"
+nlu:
+  - intent: greet
+    examples: |
+      - hey
+      - hello
+      - hi
+      - hello there
+      - good morning
+      - good evening
+      - moin
+      - hey there
+      - let's go
+      - hey dude
+      - goodmorning
+      - goodevening
+      - good afternoon
+      - salam
+      - marhaba
+      - مرحبا
+      - سلام
+
+  - intent: goodbye
+    examples: |
+      - cu
+      - good by
+      - cee you later
+      - good night
+      - bye
+      - goodbye
+      - have a nice day
+      - see you around
+      - bye bye
+      - see you later
+      - ma'a salama
+      - مع السلامة
+
+  - intent: affirm
+    examples: |
+      - yes
+      - y
+      - indeed
+      - of course
+      - that sounds good
+      - correct
+      - na'am
+      - نعم
+
+  - intent: deny
+    examples: |
+      - no
+      - n
+      - never
+      - I don't think so
+      - don't like that
+      - no way
+      - not really
+      - la
+      - لا
+
+  - intent: mood_great
+    examples: |
+      - perfect
+      - great
+      - amazing
+      - feeling like a king
+      - wonderful
+      - I am feeling very good
+      - I am great
+      - I am amazing
+      - I am going to save the world
+      - super stoked
+      - extremely good
+      - so so perfect
+      - so good
+      - so perfect
+
+  - intent: mood_unhappy
+    examples: |
+      - my day was horrible
+      - I am sad
+      - I don't feel very well
+      - I am disappointed
+      - super sad
+      - I'm so sad
+      - sad
+      - very sad
+      - unhappy
+      - not good
+      - not very good
+      - extremly sad
+      - so saad
+      - so sad
+
+  - intent: bot_challenge
+    examples: |
+      - are you a bot?
+      - are you a human?
+      - am I talking to a bot?
+      - am I talking to a human?
+
+  # Enhanced department intents with entities
+  - intent: ask_department_info
+    examples: |
+      - Tell me about [Computer Engineering](department)
+      - What is [Law](department) like?
+      - I want to know about [Pharmacy](department)
+      - Tell me more about [Dentistry](department)
+      - What can you tell me about [Nursing](department)?
+      - I'm interested in [Accounting](department)
+      - Tell me about [Business and Management](department)
+      - What is [Entrepreneurship and Marketing](department)?
+      - I want to study [Finance and Banking](department)
+      - Tell me about [International Relations and Diplomacy](department)
+      - What is [International Trade and Logistics](department)?
+      - Tell me about [Computer Education](department)
+      - I'm interested in [Biology Education](department)
+      - What is [English Language Teaching](department)?
+      - Tell me about IT
+      - What is Information Technology like?
+      - I want to know about IT
+      - Tell me about Information Technology
+      - What can you tell me about IT?
+      - I'm interested in Information Technology
+      - Tell me about Computer Science
+      - What is CS like?
+      - I want to know about Computer Science
+      - Tell me about Technology
+      - What is Tech like?
+
+  - intent: ask_career_outcomes
+    examples: |
+      - What can I become after studying [Computer Engineering](department)?
+      - What jobs are available for [Law](department) graduates?
+      - What careers can I pursue with [Pharmacy](department)?
+      - What can I do after [Dentistry](department)?
+      - What are the job opportunities for [Nursing](department)?
+      - What can I become with [Accounting](department)?
+      - What careers are available after [Business and Management](department)?
+      - What jobs can I get with [Entrepreneurship and Marketing](department)?
+      - What can I do after [Finance and Banking](department)?
+      - What are the career options for [International Relations](department)?
+      - What jobs are available after [International Trade](department)?
+      - What can I become after graduation?
+      - What are the future opportunities?
+      - What will I do after this degree?
+      - What can I become after studying IT?
+      - What jobs are available for Information Technology graduates?
+      - What careers can I pursue with Computer Science?
+      - What can I do after studying Technology?
+
+  - intent: ask_courses_subjects
+    examples: |
+      - What courses will I study in [Computer Engineering](department)?
+      - What subjects are taught in [Law](department)?
+      - What will I learn in [Pharmacy](department)?
+      - What courses are in [Dentistry](department)?
+      - What subjects do [Nursing](department) students take?
+      - What courses are offered in [Accounting](department)?
+      - What will I study in [Business and Management](department)?
+      - What subjects are in [Entrepreneurship and Marketing](department)?
+      - What courses are in [Finance and Banking](department)?
+      - What will I learn in [International Relations](department)?
+      - What subjects are in [International Trade](department)?
+      - What is the curriculum like?
+      - What topics are covered?
+      - What will I study?
+
+  - intent: ask_requirements
+    examples: |
+      - What are the requirements for [Computer Engineering](department)?
+      - Do I need specific qualifications for [Law](department)?
+      - What grades do I need for [Pharmacy](department)?
+      - What are the entry criteria for [Dentistry](department)?
+      - What do I need to apply for [Nursing](department)?
+      - What are the admission requirements for [Accounting](department)?
+      - What qualifications do I need for [Business and Management](department)?
+      - What are the requirements for [Entrepreneurship and Marketing](department)?
+      - What do I need to apply for [Finance and Banking](department)?
+      - What are the requirements for [International Relations](department)?
+      - What do I need for [International Trade](department)?
+      - What are the admission criteria?
+      - What grades do I need?
+      - What documents are required?
+
+  - intent: ask_internships
+    examples: |
+      - Where do [Computer Engineering](department) students do internships?
+      - What internship opportunities are available for [Law](department)?
+      - Do [Pharmacy](department) students have internships?
+      - What internships are available for [Dentistry](department)?
+      - Where do [Nursing](department) students intern?
+      - What internship opportunities are there for [Accounting](department)?
+      - Do [Business and Management](department) students do internships?
+      - What internships are available for [Entrepreneurship](department)?
+      - Where do [Finance and Banking](department) students intern?
+      - What internship opportunities are there for [International Relations](department)?
+      - Do [International Trade](department) students have internships?
+      - Is internship mandatory?
+      - How long is the internship period?
+      - What companies offer internships?
+
+  - intent: ask_graduation
+    examples: |
+      - Do I have to do a graduation project for [Computer Engineering](department)?
+      - What are the graduation requirements for [Law](department)?
+      - Is there a thesis requirement for [Pharmacy](department)?
+      - What do I need to graduate from [Dentistry](department)?
+      - What are the graduation criteria for [Nursing](department)?
+      - Do I need a final project for [Accounting](department)?
+      - What are the graduation requirements for [Business and Management](department)?
+      - Is there a capstone project for [Entrepreneurship](department)?
+      - What do I need to graduate from [Finance and Banking](department)?
+      - What are the graduation requirements for [International Relations](department)?
+      - Do I need a thesis for [International Trade](department)?
+      - What do I need to graduate?
+      - Is there a final project?
+      - Do I need to defend my thesis?
+
+  - intent: ask_electives
+    examples: |
+      - Can I take elective courses in [Computer Engineering](department)?
+      - What elective options are available for [Law](department)?
+      - How many electives can I choose in [Pharmacy](department)?
+      - Are there optional courses in [Dentistry](department)?
+      - Can I customize my curriculum in [Nursing](department)?
+      - What additional courses can I take in [Accounting](department)?
+      - Are there specialization tracks in [Business and Management](department)?
+      - Can I take courses from other departments in [Entrepreneurship](department)?
+      - What are the elective requirements for [Finance and Banking](department)?
+      - Can I choose electives in [International Relations](department)?
+      - What elective options are there for [International Trade](department)?
+      - Can I take elective courses?
+      - What optional courses are available?
+      - How do I choose my electives?
+
+  - intent: ask_degree_info
+    examples: |
+      - What degree will I get from [Computer Engineering](department)?
+      - What type of degree is [Law](department)?
+      - What is the degree title for [Pharmacy](department)?
+      - What qualification will I receive from [Dentistry](department)?
+      - What degree do [Nursing](department) students get?
+      - What is the degree name for [Accounting](department)?
+      - What type of degree is [Business and Management](department)?
+      - What qualification will I get from [Entrepreneurship](department)?
+      - What degree do [Finance and Banking](department) students receive?
+      - What is the degree title for [International Relations](department)?
+      - What qualification will I get from [International Trade](department)?
+      - What degree will I receive?
+      - What type of degree is this?
+      - What qualification will I get?
+
+  - intent: ask_department_comparison
+    examples: |
+      - What's the difference between [Computer Engineering](department) and [Computer Education](department)?
+      - Compare [Law](department) vs [International Relations](department)
+      - What's the difference between [Pharmacy](department) and [Nursing](department)?
+      - Compare [Dentistry](department) vs [Pharmacy](department)
+      - What's the difference between [Accounting](department) and [Finance and Banking](department)?
+      - Compare [Business and Management](department) vs [Entrepreneurship and Marketing](department)
+      - What's the difference between [Computer Engineering](department) and [Computer Education](department)?
+      - Compare [Law](department) vs [International Relations](department)
+      - Which is better: [Computer Engineering](department) or [Computer Education](department)?
+      - Should I choose [Law](department) or [International Relations](department)?
+      - What's the difference between these departments?
+      - Which department should I choose?
+      - Can you compare these programs?
+
+  - intent: ask_personality_match
+    examples: |
+      - I like technology and programming, which department should I choose?
+      - I'm good at communication and public speaking, what's best for me?
+      - I enjoy working with people and helping others, what department fits me?
+      - I love science and research, which program should I apply for?
+      - I'm creative and like design, what department matches my personality?
+      - I'm good at math and problem-solving, what should I study?
+      - I like business and entrepreneurship, which department is right for me?
+      - I'm interested in international affairs, what should I study?
+      - I want to work in healthcare, which department should I choose?
+      - I like organizing and managing, what's the best fit for me?
+      - Which department is best for someone who likes [technology](interest)?
+      - I'm interested in [science](interest), what should I study?
+      - What's the best department for someone who likes [business](interest)?
+      - Which program fits someone who enjoys [helping others](interest)?
+
+  - intent: ask_facilities
+    examples: |
+      - What facilities are available for [Computer Engineering](department)?
+      - What labs do [Law](department) students have access to?
+      - What facilities are there for [Pharmacy](department)?
+      - What labs are available for [Dentistry](department)?
+      - What facilities do [Nursing](department) students use?
+      - What labs are there for [Accounting](department)?
+      - What facilities are available for [Business and Management](department)?
+      - What labs do [Entrepreneurship](department) students have?
+      - What facilities are there for [Finance and Banking](department)?
+      - What labs are available for [International Relations](department)?
+      - What facilities do [International Trade](department) students use?
+      - What facilities are available?
+      - What labs do students have access to?
+      - What equipment is available?
+
+  - intent: ask_application_tips
+    examples: |
+      - How do I apply for [Computer Engineering](department)?
+      - What tips do you have for applying to [Law](department)?
+      - How should I prepare for [Pharmacy](department) application?
+      - What advice do you have for [Dentistry](department) application?
+      - How do I apply for [Nursing](department)?
+      - What tips do you have for [Accounting](department) application?
+      - How should I prepare for [Business and Management](department)?
+      - What advice do you have for [Entrepreneurship](department) application?
+      - How do I apply for [Finance and Banking](department)?
+      - What tips do you have for [International Relations](department)?
+      - How should I prepare for [International Trade](department) application?
+      - How do I apply?
+      - What tips do you have for application?
+      - What advice do you have for applying?
+
+  - intent: ask_extracurriculars
+    examples: |
+      - What extracurricular activities are available for [Computer Engineering](department)?
+      - What clubs can [Law](department) students join?
+      - What activities are there for [Pharmacy](department) students?
+      - What extracurriculars are available for [Dentistry](department)?
+      - What clubs can [Nursing](department) students join?
+      - What activities are there for [Accounting](department) students?
+      - What extracurriculars are available for [Business and Management](department)?
+      - What clubs can [Entrepreneurship](department) students join?
+      - What activities are there for [Finance and Banking](department) students?
+      - What extracurriculars are available for [International Relations](department)?
+      - What clubs can [International Trade](department) students join?
+      - What extracurricular activities are available?
+      - What clubs can students join?
+      - What activities are there?
+
+  - intent: ask_faq
+    examples: |
+      - I have questions about [Computer Engineering](department)
+      - Can you answer my questions about [Law](department)?
+      - I need help understanding [Pharmacy](department)
+      - I have questions about [Dentistry](department)
+      - Can you help me understand [Nursing](department)?
+      - I need information about [Accounting](department)
+      - I have questions about [Business and Management](department)
+      - Can you answer my questions about [Entrepreneurship](department)?
+      - I need help understanding [Finance and Banking](department)
+      - I have questions about [International Relations](department)
+      - Can you help me understand [International Trade](department)?
+      - I have questions about this department
+      - Can you help me understand this program?
+      - I need more information
+
+  - intent: out_of_scope
+    examples: |
+      - I want to order a pizza
+      - Book a flight
+      - What's the weather like?
+      - Tell me a joke
+      - Play music
+      - Set an alarm
+      - What time is it?
+      - How old are you?
+      - What's your favorite color?
+
+entities:
+  - department
+  - interest

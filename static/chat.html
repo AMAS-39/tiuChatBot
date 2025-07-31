@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>TIUAdvisor Bot</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-100">
+    <div class="flex items-center justify-center min-h-screen p-4">
+      <div class="w-full max-w-xl bg-white shadow-2xl rounded-2xl p-6 flex flex-col space-y-4">
+        <h1 class="text-3xl font-bold text-blue-700 text-center">TIUAdvisor Bot 💬</h1>
+
+        <div id="messages" class="flex-1 space-y-3 h-96 overflow-y-auto px-2 scroll-smooth">
+          <!-- Messages will appear here -->
+        </div>
+
+        <div class="flex gap-2">
+          <input
+            id="userInput"
+            type="text"
+            placeholder="Ask me anything..."
+            class="flex-1 px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400"
+            onkeydown="if(event.key === 'Enter') sendMessage()"
+          />
+          <button
+            onclick="sendMessage()"
+            class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg transition duration-200"
+          >
+            Send
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      async function sendMessage() {
+        const input = document.getElementById('userInput');
+        const msg = input.value.trim();
+        if (!msg) return;
+
+        appendMessage('You', msg, 'self-end bg-blue-100 text-gray-800');
+        input.value = '';
+
+        try {
+          const response = await fetch('http://127.0.0.1:8000/ask', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ message: msg }),
+          });
+
+          const data = await response.json();
+          const responses = data.answers || [data.answer] || ['Sorry, I didn’t understand.'];
+          responses.forEach((ans) => {
+  try {
+    // If accidentally passed JSON string, parse it and display department + description
+    if (typeof ans === 'string' && ans.trim().startsWith('{')) {
+      const parsed = JSON.parse(ans);
+      const text = parsed.department + ": " + (parsed.description || "...");
+      appendMessage('Bot', text, 'self-start bg-yellow-200 text-gray-900');
+    } else {
+      appendMessage('Bot', typeof ans === 'string' ? ans : ans.text, 'self-start bg-gray-200 text-gray-900');
+    }
+  } catch {
+    appendMessage('Bot', typeof ans === 'string' ? ans : '⚠️ Unreadable response.', 'self-start bg-red-100 text-red-700');
+  }
+});
+
+        } catch (error) {
+          appendMessage('Bot', '⚠️ Error connecting to the server.', 'self-start bg-red-100 text-red-700');
+        }
+      }
+
+      function appendMessage(sender, text, extraClasses) {
+        const msg = document.createElement('div');
+        msg.className = `max-w-[75%] p-3 rounded-xl ${extraClasses}`;
+        msg.innerHTML = `<div class="text-sm font-semibold mb-1">${sender}</div><div class="text-base">${text}</div>`;
+        const messagesContainer = document.getElementById('messages');
+        messagesContainer.appendChild(msg);
+        messagesContainer.scrollTop = messagesContainer.scrollHeight;
+      }
+    </script>
+  </body>
+</html>

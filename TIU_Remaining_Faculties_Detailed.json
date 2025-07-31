@@ -1,0 +1,627 @@
+[
+  {
+    "department": "Law",
+    "faculty": "Faculty of Law",
+    "requirements": "Literary or Scientific High School Diploma",
+    "description": "Focuses on legal systems, justice, civil and criminal law...",
+    "ideal_student": "Strong in reading and writing, analytical thinker...",
+    "core_courses": [
+      "Constitutional Law",
+      "Civil Law",
+      "Criminal Law",
+      "International Law",
+      "Legal Research & Writing",
+      "Administrative Law"
+    ],
+    "facilities": "Mock courtrooms, law library, case study rooms, legal databases.",
+    "internship_info": "Internships with law firms, courts, or government legal departments.",
+    "application_tips": "Good communication skills and logical reasoning are important.",
+    "future_opportunities": "Lawyer, judge, legal consultant, or Master\u2019s in Law.",
+    "extracurriculars": "Moot court, legal debates, model parliaments.",
+    "faq": [
+      {
+        "q": "Can I become a lawyer after this degree?",
+        "a": "Yes, after passing national bar exams."
+      },
+      {
+        "q": "Do we participate in real cases?",
+        "a": "You\u2019ll observe or assist during internships."
+      }
+    ]
+  },
+  {
+    "department": "Pharmacy",
+    "faculty": "Faculty of Pharmacy",
+    "requirements": "Scientific High School Diploma",
+    "description": "Trains students in drug design, pharmacology, and clinical pharmacy...",
+    "ideal_student": "Strong background in chemistry and biology...",
+    "core_courses": [
+      "Pharmacology",
+      "Pharmaceutical Chemistry",
+      "Clinical Pharmacy",
+      "Pharmacognosy",
+      "Toxicology",
+      "Pharmaceutics"
+    ],
+    "facilities": "Pharmacy labs, simulation rooms, chemical analysis labs.",
+    "internship_info": "Hospital or community pharmacy training in later study years.",
+    "application_tips": "High scores in biology and chemistry are crucial.",
+    "future_opportunities": "Licensed pharmacist, pharmaceutical researcher...",
+    "extracurriculars": "Health awareness campaigns, pharma fairs.",
+    "faq": [
+      {
+        "q": "Is this program clinically focused?",
+        "a": "Yes, emphasis on patient care and safety."
+      },
+      {
+        "q": "Do I get licensed after graduation?",
+        "a": "Yes, after internship and licensing exams."
+      }
+    ]
+  },
+  {
+    "department": "Dentistry",
+    "faculty": "Faculty of Dentistry",
+    "requirements": "Scientific High School Diploma with a high average",
+    "description": "Prepares students to become licensed dentists...",
+    "ideal_student": "Manual dexterity, detail-oriented...",
+    "core_courses": [
+      "Oral Anatomy",
+      "Restorative Dentistry",
+      "Oral Surgery",
+      "Periodontology",
+      "Dental Radiology",
+      "Orthodontics"
+    ],
+    "facilities": "Dental simulation labs, patient treatment units...",
+    "internship_info": "Clinical rotations in university clinics or hospitals.",
+    "application_tips": "High grades in biology and chemistry are essential.",
+    "future_opportunities": "General dentist, orthodontist, MSc/PhD in Dentistry.",
+    "extracurriculars": "Dental camps, oral hygiene drives.",
+    "faq": [
+      {
+        "q": "Do I work with real patients?",
+        "a": "Yes, clinical practice begins in senior years."
+      },
+      {
+        "q": "Is licensing automatic?",
+        "a": "No, you must pass board exams after graduation."
+      }
+    ]
+  },
+  {
+    "department": "Nursing",
+    "faculty": "Faculty of Nursing",
+    "requirements": "Scientific High School Diploma",
+    "description": "Equips students with the skills to provide patient care...",
+    "ideal_student": "Empathetic, disciplined, strong in biology...",
+    "core_courses": [
+      "Fundamentals of Nursing",
+      "Anatomy and Physiology",
+      "Medical-Surgical Nursing",
+      "Pediatric Nursing",
+      "Psychiatric Nursing",
+      "Public Health Nursing"
+    ],
+    "facilities": "Nursing skills lab, simulation ward, hospital partnerships.",
+    "internship_info": "Hospital rotations start early and continue throughout.",
+    "application_tips": "Highlight compassion, resilience, and teamwork.",
+    "future_opportunities": "Registered Nurse, ICU nurse, MSc in Nursing.",
+    "extracurriculars": "Health awareness drives, emergency response training.",
+    "faq": [
+      {
+        "q": "Will I work in hospitals?",
+        "a": "Yes, clinical training is continuous."
+      },
+      {
+        "q": "Is this degree recognized for licensing?",
+        "a": "Yes, after passing licensure exams."
+      }
+    ]
+  },
+  {
+    "department": "Accounting",
+    "faculty": "Faculty of Administrative Sciences",
+    "requirements": "Scientific or Literary High School Diploma",
+    "description": "Focuses on financial reporting, auditing, taxation, and managerial accounting to prepare students for roles in finance and accounting.",
+    "ideal_student": "Detail-oriented, strong with numbers, and interested in financial systems and compliance.",
+    "core_courses": [
+      "Financial Accounting",
+      "Managerial Accounting",
+      "Auditing",
+      "Cost Accounting",
+      "Taxation Principles",
+      "Accounting Information Systems"
+    ],
+    "facilities": "Computerized accounting labs, financial databases, ERP simulation tools.",
+    "internship_info": "Internships with accounting firms, banks, or internal finance departments.",
+    "application_tips": "Strong math skills and attention to detail are essential. Integrity is highly valued.",
+    "future_opportunities": "Accountant, auditor, financial analyst, or CPA pathway.",
+    "extracurriculars": "Finance clubs, accounting case competitions, guest lectures from firms.",
+    "faq": [
+      {"q": "Is certification like CPA part of the program?", "a": "You’ll be prepared for it, but need to apply separately."},
+      {"q": "Will I learn accounting software?", "a": "Yes, tools like QuickBooks or SAP are introduced."}
+    ]
+  },
+  {
+    "department": "Business and Management",
+    "faculty": "Faculty of Administrative Sciences",
+    "requirements": "Scientific or Literary High School Diploma",
+    "description": "Offers a broad understanding of how businesses operate, covering leadership, strategy, marketing, and operations.",
+    "ideal_student": "Interested in leadership, entrepreneurship, and managing teams or organizations.",
+    "core_courses": [
+      "Principles of Management",
+      "Organizational Behavior",
+      "Strategic Management",
+      "Operations Management",
+      "Marketing Principles",
+      "Human Resource Management"
+    ],
+    "facilities": "Case study rooms, simulation software, entrepreneurship incubator.",
+    "internship_info": "Internships in corporations, start-ups, or business consultancies.",
+    "application_tips": "Highlight leadership potential or any past entrepreneurial activity.",
+    "future_opportunities": "Manager, business analyst, operations coordinator, MBA pathway.",
+    "extracurriculars": "Business clubs, leadership seminars, case competitions.",
+    "faq": [
+      {"q": "Is this program good for starting a business?", "a": "Yes, it offers foundational knowledge for entrepreneurs."},
+      {"q": "Will I work in teams?", "a": "Teamwork and group projects are a major part of the program."}
+    ]
+  },
+  {
+    "department": "Entrepreneurship and Marketing",
+    "faculty": "Faculty of Administrative Sciences",
+    "requirements": "Scientific or Literary High School Diploma",
+    "description": "Combines creative thinking and market strategy with business planning to nurture entrepreneurial skills.",
+    "ideal_student": "Innovative, communicative, and interested in launching products or services.",
+    "core_courses": [
+      "Entrepreneurship and Innovation",
+      "Marketing Strategy",
+      "Digital Marketing",
+      "Business Plan Development",
+      "Consumer Behavior",
+      "Startup Finance"
+    ],
+    "facilities": "Startup lab, digital marketing tools, entrepreneurship incubator.",
+    "internship_info": "Intern at marketing agencies or work with local startups and business mentors.",
+    "application_tips": "Demonstrate creativity or past business ideas/projects.",
+    "future_opportunities": "Startup founder, marketing manager, business developer, or MBA in Marketing.",
+    "extracurriculars": "Startup competitions, pitch nights, marketing campaigns.",
+    "faq": [
+      {"q": "Do I have to start a business during the course?", "a": "Not mandatory, but many students do for projects."},
+      {"q": "Will I learn about digital tools?", "a": "Yes, including SEO, content creation, and social media."}
+    ]
+  },
+  {
+    "department": "Finance and Banking",
+    "faculty": "Faculty of Administrative Sciences",
+    "requirements": "Scientific or Literary High School Diploma",
+    "description": "Focuses on corporate finance, investment strategies, and the structure of banking institutions.",
+    "ideal_student": "Analytical thinker, interested in markets, investments, and financial instruments.",
+    "core_courses": [
+      "Corporate Finance",
+      "Investment Analysis",
+      "Banking Systems",
+      "Risk Management",
+      "International Finance",
+      "Financial Markets and Institutions"
+    ],
+    "facilities": "Finance lab, trading simulation platforms, Bloomberg terminals (if available).",
+    "internship_info": "Banking internships or finance departments in large companies.",
+    "application_tips": "A strong interest in economics, numbers, and markets helps stand out.",
+    "future_opportunities": "Banker, investment analyst, financial advisor, or MSc in Finance.",
+    "extracurriculars": "Stock trading competitions, finance forums, economics club.",
+    "faq": [
+      {"q": "Will I learn how to invest?", "a": "Yes, through case studies and portfolio simulations."},
+      {"q": "Can I work in a bank after graduating?", "a": "Yes, many roles are available in both retail and corporate banking."}
+    ]
+  },
+  {
+    "department": "International Relations and Diplomacy",
+    "faculty": "Faculty of Administrative Sciences",
+    "requirements": "Literary or Scientific High School Diploma",
+    "description": "Examines global politics, international law, and diplomatic practices to prepare students for careers in international affairs.",
+    "ideal_student": "Interested in world events, diplomacy, languages, and problem-solving.",
+    "core_courses": [
+      "International Law",
+      "Global Governance",
+      "Diplomatic Protocols",
+      "Conflict Resolution",
+      "Foreign Policy Analysis",
+      "International Organizations"
+    ],
+    "facilities": "Model UN room, policy simulation tools, international law library.",
+    "internship_info": "Internships with consulates, NGOs, or political organizations.",
+    "application_tips": "Interest in history, politics, and international affairs is crucial.",
+    "future_opportunities": "Diplomat, foreign affairs analyst, NGO coordinator, or MA in IR.",
+    "extracurriculars": "Model UN, diplomacy clubs, international seminars.",
+    "faq": [
+      {"q": "Do we study global issues?", "a": "Yes, including conflict, diplomacy, and international cooperation."},
+      {"q": "Can I work in embassies?", "a": "Yes, this degree is relevant to consular and diplomatic positions."}
+    ]
+  },
+  {
+    "department": "International Trade and Logistics",
+    "faculty": "Faculty of Administrative Sciences",
+    "requirements": "Scientific or Literary High School Diploma",
+    "description": "Prepares students to manage international trade operations, supply chains, and logistics systems.",
+    "ideal_student": "Organized, interested in business operations, global trade, and problem-solving.",
+    "core_courses": [
+      "International Trade Law",
+      "Logistics and Supply Chain Management",
+      "Global Marketing",
+      "Transportation Management",
+      "Customs Procedures",
+      "Warehouse & Inventory Systems"
+    ],
+    "facilities": "Logistics simulation lab, trade databases, ERP software tools.",
+    "internship_info": "Hands-on training in shipping companies, logistics firms, or customs agencies.",
+    "application_tips": "Show an interest in global business and operational systems.",
+    "future_opportunities": "Logistics coordinator, customs agent, trade compliance officer, or MSc in Supply Chain Management.",
+    "extracurriculars": "Trade case competitions, port visits, logistics tech workshops.",
+    "faq": [
+      {"q": "Do I need to learn regulations?", "a": "Yes, legal and customs procedures are a major part."},
+      {"q": "Is there practical training?", "a": "Yes, through internships and supply chain simulations."}
+    ]
+  },
+{
+    "department": "English Language Teaching",
+    "faculty": "Faculty of Education",
+    "requirements": "Literature or Scientific High School Diploma",
+    "description": "Prepares students to become qualified English language teachers, focusing on linguistics, teaching methods, and classroom management.",
+    "ideal_student": "Fluent in English, enjoys language learning, patient and passionate about teaching.",
+    "core_courses": [
+      "Introduction to Linguistics",
+      "English Grammar and Composition",
+      "Language Acquisition",
+      "Teaching Methodology",
+      "Educational Psychology",
+      "Curriculum Design"
+    ],
+    "facilities": "Language labs, teaching simulation rooms, educational technology tools.",
+    "internship_info": "Teaching practice in schools during the final year under supervision.",
+    "application_tips": "Strong English communication skills and an interest in education are key.",
+    "future_opportunities": "English teacher, curriculum developer, education consultant, or MA in TESOL or Education.",
+    "extracurriculars": "Spoken word events, language clubs, teaching workshops, school visits.",
+    "faq": [
+      {"q": "Do I need to be fluent in English?", "a": "Yes, since courses are in English and you'll be teaching the language."},
+      {"q": "Where do internships take place?", "a": "Usually at local public or private schools."}
+    ]
+  },
+  {
+    "department": "Mathematics Education",
+    "faculty": "Faculty of Education",
+    "requirements": "Scientific High School Diploma",
+    "description": "Equips students with deep mathematical knowledge and pedagogical skills to teach mathematics effectively.",
+    "ideal_student": "Enjoys mathematics, logical reasoning, and helping others understand complex ideas.",
+    "core_courses": [
+      "Calculus I & II",
+      "Linear Algebra",
+      "Mathematics Teaching Methods",
+      "Educational Assessment",
+      "Statistics and Probability",
+      "Math Curriculum and Instruction"
+    ],
+    "facilities": "Math labs, teaching classrooms with interactive tools, smart boards.",
+    "internship_info": "Classroom-based teaching internships in schools during senior years.",
+    "application_tips": "Confidence in mathematics and interest in teaching are essential.",
+    "future_opportunities": "Math teacher, tutor, curriculum coordinator, or Master’s in Education or Mathematics.",
+    "extracurriculars": "Math competitions, tutoring clubs, educational fairs.",
+    "faq": [
+      {"q": "Is this program mostly math or education?", "a": "A balance of both — teaching math effectively is the goal."},
+      {"q": "Will I practice teaching?", "a": "Yes, practical training is part of the final year."}
+    ]
+  },
+  {
+    "department": "Biology Education",
+    "faculty": "Faculty of Education",
+    "requirements": "Scientific High School Diploma",
+    "description": "Combines biology content with educational training to prepare future high school biology teachers.",
+    "ideal_student": "Curious about life sciences, enjoys lab work and explaining biology to others.",
+    "core_courses": [
+      "Cell Biology",
+      "Genetics",
+      "Human Physiology",
+      "Biology Teaching Methods",
+      "Lab Techniques in Biology",
+      "Educational Psychology"
+    ],
+    "facilities": "Biology labs, microscopy labs, science education classrooms.",
+    "internship_info": "School placements with mentoring from experienced biology teachers.",
+    "application_tips": "Strong biology background and enthusiasm for science education are recommended.",
+    "future_opportunities": "Biology teacher, science coordinator, or MSc in Biology or Education.",
+    "extracurriculars": "Science exhibitions, biology club, environmental education projects.",
+    "faq": [
+      {"q": "Do we get lab experience?", "a": "Yes, labs are part of your training in both science and teaching."},
+      {"q": "Can I work in science roles too?", "a": "Primarily prepares you for teaching, but lab work is a useful skill."}
+    ]
+  },
+  {
+    "department": "Physics Education",
+    "faculty": "Faculty of Education",
+    "requirements": "Scientific High School Diploma",
+    "description": "Prepares students to teach physics effectively through a blend of scientific theory and pedagogical methods.",
+    "ideal_student": "Strong in math and science, passionate about physics and education, likes solving problems.",
+    "core_courses": [
+      "Classical Mechanics",
+      "Electricity and Magnetism",
+      "Modern Physics",
+      "Physics Teaching Methods",
+      "Science Lab Management",
+      "Educational Measurement"
+    ],
+    "facilities": "Physics labs, experimental setups, science education rooms.",
+    "internship_info": "Teaching practice at secondary schools under supervision.",
+    "application_tips": "Solid physics knowledge and interest in teaching required.",
+    "future_opportunities": "Physics teacher, science educator, lab instructor, or MSc in Physics or Teaching.",
+    "extracurriculars": "Science fairs, physics olympiads, school lab outreach events.",
+    "faq": [
+      {"q": "How much physics is taught?", "a": "In-depth physics content along with teaching methods."},
+      {"q": "Are there lab experiments?", "a": "Yes, and you're trained to run them in school settings too."}
+    ]
+  },
+  {
+    "department": "Computer Education",
+    "faculty": "Faculty of Education",
+    "requirements": "Scientific High School Diploma",
+    "description": "Combines computer science basics with educational theory to train future IT teachers.",
+    "ideal_student": "Interested in teaching computer skills, enjoys software and educational technologies.",
+    "core_courses": [
+      "Introduction to Programming",
+      "Computer Networks",
+      "Educational Technologies",
+      "Instructional Design",
+      "Multimedia Tools in Education",
+      "Teaching ICT in Schools"
+    ],
+    "facilities": "Computer labs, e-learning systems, interactive teaching tech rooms.",
+    "internship_info": "Internship includes supervised teaching of computer-related subjects at local schools.",
+    "application_tips": "Interest in both computing and education is key. No advanced coding needed at entry.",
+    "future_opportunities": "ICT teacher, edtech developer, school IT coordinator, or M.Ed. in Education Technology.",
+    "extracurriculars": "Tech literacy campaigns, school IT support projects, programming workshops.",
+    "faq": [
+      {"q": "Do I need to be a coder?", "a": "Basic programming is taught, but focus is on teaching and tools."},
+      {"q": "Where do I teach after graduation?", "a": "Secondary schools, training centers, or online education platforms."}
+    ]
+  },{
+    "department": "Information Technology",
+    "faculty": "Faculty of Science",
+    "requirements": "Scientific High School Diploma",
+    "description": "Focuses on applying computing technology to solve real-world problems, including systems development, data management, and IT infrastructure.",
+    "ideal_student": "Logical thinker, enjoys working with computers, databases, and solving tech-related issues.",
+    "core_courses": [
+      "Database Systems",
+      "Network Administration",
+      "Information Security",
+      "Web Development",
+      "IT Project Management",
+      "Cloud Computing"
+    ],
+    "facilities": "Computer labs, networking labs, cybersecurity simulation tools, cloud access platforms.",
+    "internship_info": "Internship in IT departments of companies or public institutions typically during final year.",
+    "application_tips": "Show interest in technology or troubleshooting. Some exposure to basic computing is useful.",
+    "future_opportunities": "IT administrator, systems analyst, cloud specialist, or postgraduate study in IT or Cybersecurity.",
+    "extracurriculars": "IT club, coding bootcamps, tech support volunteering, IT workshops.",
+    "faq": [
+      {"q": "Is programming heavily involved?", "a": "Less than computer science, but still part of core subjects."},
+      {"q": "Is there a focus on networking and security?", "a": "Yes, it’s one of the key components of the degree."}
+    ]
+  },
+  {
+    "department": "Medical Analysis",
+    "faculty": "Faculty of Science",
+    "requirements": "Scientific High School Diploma",
+    "description": "Trains students to conduct lab tests for diagnosing diseases, managing healthcare data, and working in clinical environments.",
+    "ideal_student": "Interested in biology and chemistry, detail-oriented, and committed to healthcare and lab work.",
+    "core_courses": [
+      "Clinical Biochemistry",
+      "Microbiology",
+      "Hematology",
+      "Medical Laboratory Techniques",
+      "Immunology",
+      "Pathophysiology"
+    ],
+    "facilities": "Clinical labs, microbiology and hematology labs, sample analysis equipment.",
+    "internship_info": "Practical training at hospitals or diagnostic laboratories is required.",
+    "application_tips": "Strong biology and chemistry background recommended. Passion for health science helps.",
+    "future_opportunities": "Medical lab technician, research assistant, roles in public health or MSc in Medical Science.",
+    "extracurriculars": "Medical science fairs, lab technique workshops, public health campaigns.",
+    "faq": [
+      {"q": "Do we work in real labs?", "a": "Yes, practical sessions and internships are essential."},
+      {"q": "Can this lead to a medical career?", "a": "It’s more lab-based but can lead to clinical support or further study."}
+    ]
+  }
+,
+  {
+    "department": "Computer Engineering",
+    "faculty": "Faculty of Engineering",
+    "requirements": "Scientific High School Diploma",
+    "description": "Prepares students to design, develop, and analyze both hardware and software systems, bridging electrical engineering and computer science.",
+    "ideal_student": "Analytical, loves coding and problem-solving, passionate about tech innovation and systems thinking.",
+    "core_courses": [
+      "Data Structures and Algorithms",
+      "Computer Architecture",
+      "Operating Systems",
+      "Software Engineering",
+      "Machine Learning",
+      "Cybersecurity",
+      "Embedded Systems"
+    ],
+    "facilities": "Computer labs, robotics lab, embedded systems lab, cloud computing lab.",
+    "internship_info": "Internship required in the final year at IT companies, startups, or tech departments.",
+    "application_tips": "Show programming or project experience. Strong math and logical thinking are a plus.",
+    "future_opportunities": "Software developer, AI engineer, systems analyst, or postgraduate studies in CS or AI.",
+    "extracurriculars": "Hackathons, programming competitions, robotics club, IEEE student branch.",
+    "faq": [
+      {"q": "Do I need to know coding before applying?", "a": "It's helpful, but the program starts from basics."},
+      {"q": "What programming languages are taught?", "a": "C++, Python, Java, and embedded C."}
+    ]
+  },
+  {
+    "department": "Aviation Engineering",
+    "faculty": "Faculty of Engineering",
+    "requirements": "Scientific High School Diploma with average ≥ 72",
+    "description": "Focuses on the technical aspects of aircraft design, maintenance, and aerospace systems.",
+    "ideal_student": "Detail-oriented, good at physics and math, and passionate about aviation and flight technology.",
+    "core_courses": [
+      "Aerodynamics",
+      "Flight Mechanics",
+      "Aircraft Structures",
+      "Avionics",
+      "Aviation Safety",
+      "Propulsion Systems"
+    ],
+    "facilities": "Aircraft systems lab, wind tunnel, flight simulators, avionics lab.",
+    "internship_info": "Compulsory internship with aviation firms or maintenance units.",
+    "application_tips": "Strong physics background. Interest in mechanics and systems is key.",
+    "future_opportunities": "Aircraft maintenance engineer, airline operations, aerospace R&D.",
+    "extracurriculars": "Aviation club, drone design competitions, field visits to airports.",
+    "faq": [
+      {"q": "Is this program related to becoming a pilot?", "a": "No, it focuses on engineering, not piloting."},
+      {"q": "Do we work with real aircraft components?", "a": "Yes, especially during labs and internships."}
+    ]
+  },
+  {
+    "department": "Architectural Engineering",
+    "faculty": "Faculty of Engineering",
+    "requirements": "Scientific High School Diploma",
+    "description": "Combines architecture and structural engineering to design functional, aesthetic, and safe buildings.",
+    "ideal_student": "Creative and technically inclined, enjoys drawing, spatial design, and construction science.",
+    "core_courses": [
+      "Architectural Design Studios",
+      "Construction Materials",
+      "Building Information Modeling (BIM)",
+      "Structural Systems",
+      "Sustainable Design",
+      "Urban Planning"
+    ],
+    "facilities": "Design studios, material lab, architecture library, CAD/BIM software labs.",
+    "internship_info": "Internship with design firms or urban planning projects is required.",
+    "application_tips": "A portfolio or drawing experience is beneficial. Be prepared for both artistic and technical subjects.",
+    "future_opportunities": "Architect, building consultant, interior architect, or graduate studies in architecture.",
+    "extracurriculars": "Architecture exhibitions, design marathons, student competitions.",
+    "faq": [
+      {"q": "Do I need drawing skills?", "a": "Helpful, but you will learn and improve throughout the program."},
+      {"q": "Is it more creative or technical?", "a": "It balances creativity with structural and environmental design."}
+    ]
+  },
+  {
+    "department": "Civil Engineering",
+    "faculty": "Faculty of Engineering",
+    "requirements": "Scientific High School Diploma",
+    "description": "Trains students in infrastructure development including roads, bridges, buildings, and water systems.",
+    "ideal_student": "Enjoys solving real-world problems with math and science, practical thinker, good at teamwork.",
+    "core_courses": [
+      "Structural Analysis",
+      "Geotechnical Engineering",
+      "Transportation Engineering",
+      "Hydraulics and Fluid Mechanics",
+      "Construction Management",
+      "Environmental Engineering"
+    ],
+    "facilities": "Materials testing lab, concrete lab, surveying instruments, AutoCAD stations.",
+    "internship_info": "Field-based internship with engineering firms or government projects in 3rd/4th year.",
+    "application_tips": "Highlight math/physics grades. Good communication and planning skills help.",
+    "future_opportunities": "Construction engineer, urban planner, site engineer, MSc in Civil or Structural Engineering.",
+    "extracurriculars": "Site visits, civil engineering competitions, concrete canoe contest.",
+    "faq": [
+      {"q": "Do I work on real sites?", "a": "Yes, especially during internships and surveying labs."},
+      {"q": "Is there a lot of math?", "a": "Yes, especially in mechanics, design, and analysis."}
+    ]
+  },
+  {
+    "department": "Interior Design Engineering",
+    "faculty": "Faculty of Engineering",
+    "requirements": "Scientific High School Diploma",
+    "description": "Combines creativity and technical knowledge to design beautiful and functional interior spaces.",
+    "ideal_student": "Creative, detail-focused, enjoys working with aesthetics, textures, and space arrangement.",
+    "core_courses": [
+      "Interior Design Studio",
+      "Lighting & Color Theory",
+      "Furniture Design",
+      "3D Modeling and Rendering",
+      "Space Planning",
+      "Building Services Integration"
+    ],
+    "facilities": "Design studios, 3D modeling labs, materials library, laser cutting workshop.",
+    "internship_info": "Internship with interior design firms or architecture studios is required.",
+    "application_tips": "Interest in design and creativity matters more than technical skills initially.",
+    "future_opportunities": "Interior designer, space planner, retail or hospitality design, or Master’s in Interior Architecture.",
+    "extracurriculars": "Design expos, room makeover competitions, collaborative studio projects.",
+    "faq": [
+      {"q": "Do I need to know drawing or software?", "a": "You’ll learn during the course, but some basics help."},
+      {"q": "What kind of projects will I do?", "a": "Residential, commercial, and themed space design."}
+    ]
+  },
+  {
+    "department": "Mechatronics Engineering",
+    "faculty": "Faculty of Engineering",
+    "requirements": "Scientific High School Diploma",
+    "description": "Integrates mechanics, electronics, and computing to design smart machines and systems.",
+    "ideal_student": "Curious about robotics, automation, and electronics; likes solving engineering problems.",
+    "core_courses": [
+      "Digital Electronics",
+      "Robotics and Control Systems",
+      "Microcontrollers",
+      "Mechanical Systems Design",
+      "Automation and PLCs",
+      "Signal Processing"
+    ],
+    "facilities": "Robotics lab, embedded systems lab, mechatronics simulation stations.",
+    "internship_info": "Industry-based internship in automation, robotics, or manufacturing systems.",
+    "application_tips": "A basic interest in circuits or mechanics is great. Math and physics skills important.",
+    "future_opportunities": "Automation engineer, robotics developer, control systems analyst.",
+    "extracurriculars": "Robotics competitions, electronics clubs, Arduino projects.",
+    "faq": [
+      {"q": "Is programming involved?", "a": "Yes, especially for automation and embedded systems."},
+      {"q": "Do I need to build robots?", "a": "Yes, hands-on projects are central to the program."}
+    ]
+  },
+  {
+    "department": "Petroleum & Mining Engineering",
+    "faculty": "Faculty of Engineering",
+    "requirements": "Scientific High School Diploma",
+    "description": "Focuses on exploration, drilling, and extraction of oil, gas, and mineral resources.",
+    "ideal_student": "Interested in geology, physics, and large-scale industrial systems. Comfortable with fieldwork.",
+    "core_courses": [
+      "Reservoir Engineering",
+      "Drilling Engineering",
+      "Petroleum Geology",
+      "Mining Operations",
+      "Rock Mechanics",
+      "Energy Economics"
+    ],
+    "facilities": "Petroleum labs, rock sample analysis, drilling simulators.",
+    "internship_info": "On-site training with petroleum or mining companies, especially in summer breaks.",
+    "application_tips": "Show passion for energy or natural sciences; resilience for working in harsh environments.",
+    "future_opportunities": "Oil & gas engineer, mining operations supervisor, energy consultant.",
+    "extracurriculars": "Field trips, oil rig simulation, energy talks.",
+    "faq": [
+      {"q": "Do we visit real drilling sites?", "a": "Yes, during internships and field courses."},
+      {"q": "Is safety training included?", "a": "Yes, it’s a critical part of the curriculum."}
+    ]
+  },
+  {
+    "department": "Surveying and Geomatics Engineering",
+    "faculty": "Faculty of Engineering",
+    "requirements": "Scientific High School Diploma",
+    "description": "Teaches methods to measure, map, and model the Earth’s surface using technology and geospatial science.",
+    "ideal_student": "Detail-oriented, enjoys math and working outdoors, interested in maps and spatial data.",
+    "core_courses": [
+      "Geodesy",
+      "Remote Sensing",
+      "GPS & Satellite Positioning",
+      "Land Surveying",
+      "GIS Applications",
+      "Photogrammetry"
+    ],
+    "facilities": "Surveying equipment (total stations, GPS), GIS lab, mapping software.",
+    "internship_info": "Internships with survey offices, GIS companies, or construction sites.",
+    "application_tips": "Highlight spatial awareness, math skills, or map-related interests.",
+    "future_opportunities": "Surveyor, GIS analyst, cartographer, land development consultant.",
+    "extracurriculars": "Survey field camps, GIS hackathons, mapping competitions.",
+    "faq": [
+      {"q": "Is this the same as civil engineering?", "a": "No, it focuses more on spatial data and mapping."},
+      {"q": "Is fieldwork required?", "a": "Yes, practical outdoor work is a key component."}
+    ]
+  }
+]

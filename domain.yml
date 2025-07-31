@@ -1,0 +1,122 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - affirm
+  - deny
+  - mood_great
+  - mood_unhappy
+  - bot_challenge
+  - out_of_scope
+
+  # Enhanced department intents
+  - ask_department_info
+  - ask_career_outcomes
+  - ask_courses_subjects
+  - ask_requirements
+  - ask_internships
+  - ask_graduation
+  - ask_electives
+  - ask_degree_info
+  - ask_department_comparison
+  - ask_personality_match
+  - ask_facilities
+  - ask_application_tips
+  - ask_extracurriculars
+  - ask_faq
+
+entities:
+  - department
+  - interest
+
+slots:
+  department:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: department
+  interest:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: interest
+  user_name:
+    type: text
+    mappings:
+      - type: from_text
+  user_grade:
+    type: text
+    mappings:
+      - type: from_text
+  user_background:
+    type: text
+    mappings:
+      - type: from_text
+
+responses:
+  utter_greet:
+    - text: "Hello! 👋 I'm your TIU Advisor Bot. I can help you choose the right department and answer all your questions about Tishk International University programs. What would you like to know?"
+
+  utter_goodbye:
+    - text: "Goodbye! 👋 Feel free to come back anytime if you have more questions about TIU departments. Good luck with your academic journey!"
+
+  utter_affirm:
+    - text: "Great! 👍"
+
+  utter_deny:
+    - text: "No problem! Let me know if you need anything else."
+
+  utter_mood_great:
+    - text: "That's wonderful to hear! 😊"
+
+  utter_mood_unhappy:
+    - text: "I'm sorry to hear that. 😔 I hope I can help you find the right department to make you happy!"
+
+  utter_bot_challenge:
+    - text: "I am an AI assistant designed specifically to help you with TIU department information and academic guidance. How can I assist you today?"
+
+  utter_out_of_scope:
+    - text: "I'm specifically designed to help with TIU department information and academic guidance. Could you ask me something about TIU programs, departments, or academic requirements instead?"
+
+  # Fallback responses
+  utter_default:
+    - text: "I'm not sure I understood. Could you rephrase your question about TIU departments?"
+
+  utter_ask_department:
+    - text: "Which department would you like to know about? I can help with Computer Engineering, Law, Pharmacy, Dentistry, Nursing, Accounting, Business and Management, Entrepreneurship and Marketing, Finance and Banking, International Relations and Diplomacy, International Trade and Logistics, Computer Education, Biology Education, and English Language Teaching."
+
+  utter_ask_interest:
+    - text: "What are your main interests? For example: technology, science, business, healthcare, law, international affairs, etc."
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
+
+actions:
+  - utter_greet
+  - utter_goodbye
+  - utter_affirm
+  - utter_deny
+  - utter_mood_great
+  - utter_mood_unhappy
+  - utter_bot_challenge
+  - utter_out_of_scope
+  - utter_default
+  - utter_ask_department
+  - utter_ask_interest
+  - action_get_department_info
+  - action_get_career_outcomes
+  - action_get_courses_subjects
+  - action_get_requirements
+  - action_get_internships
+  - action_get_graduation
+  - action_get_electives
+  - action_get_degree_info
+  - action_compare_departments
+  - action_personality_match
+  - action_get_facilities
+  - action_get_application_tips
+  - action_get_extracurriculars
+  - action_get_faq
+  - action_fallback
