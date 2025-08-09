@@ -125,6 +125,17 @@ TIUBOT/
 └── 📄 README_ENHANCED.md      # This file
 ```
 
+## 🔧 New Enhancements
+
+- Sorani normalizer: `nlp/ckb_normalizer.py` and custom Rasa component `nlp/ckb_component.py` (first in pipeline)
+- Lookups and synonyms: `data/lookups/*.txt`, `data/nlu/lookups_synonyms.yml`
+- Regex features and examples: `data/nlu/regex.yml`, `data/nlu/examples.yml`
+- Deterministic VIP fact action: `action_get_department_fact`
+- Retrieval rerank (embeddings + BM25) with thresholded fallback
+- Strict form validation: `forms/recommend_form.py`
+- Disambiguation action for close intents: `action_disambiguate_intent`
+- Tests and QA script: `scripts/qa_check.sh`
+
 ## 🎯 Key Improvements for 100% Working Bot
 
 ### **1. Complete Department Coverage**

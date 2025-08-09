@@ -116,4 +116,9 @@ rules:
   - rule: Fallback for unknown intents
     steps:
       - intent: nlu_fallback
-      - action: action_fallback
+      - action: action_disambiguate_intent
+
+  - rule: VIP fact fetch
+    steps:
+      - intent: ask_requirements
+      - action: action_get_department_fact

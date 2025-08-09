@@ -1,0 +1,29 @@
+version: "3.1"
+nlu:
+  - intent: ask_requirements
+    examples: |
+      - چ پێویستە بۆ [Law](department)؟
+      - پێویستی [Pharmacy](department) چیه‌؟
+      - What are the requirements for [Computer Engineering](department)?
+      - Do I need specific grades for [Dentistry](department)?
+      - What GPA do I need for [Nursing](department)?
+      - پێداچوونەوەکانی [Information Technology](department) چیه؟
+      - What grades are needed for [Accounting](department)?
+      - How can I qualify for [Business and Management](department)?
+      - Entry criteria of [Finance and Banking](department)
+      - Admission requirements for [International Relations and Diplomacy](department)
+
+  - intent: ask_internships
+    examples: |
+      - خوێندکارانی [Computer Engineering](department) لە کوێ کارامەیی دەکەن؟
+      - Where do [Law](department) students intern?
+      - Internship options for [Pharmacy](department)
+      - Is internship required for [Dentistry](department)?
+      - Internship duration in [Nursing](department)
+      - Are there internships in [Information Technology](department)?
+      - Which companies accept [Accounting](department) interns?
+      - Internship opportunities for [Business and Management](department)
+      - کارامەیی بۆ [Finance and Banking](department)
+      - Any internships for [International Trade and Logistics](department)?
+
+

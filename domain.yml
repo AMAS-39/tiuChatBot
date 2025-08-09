@@ -29,6 +29,7 @@ intents:
 entities:
   - department
   - interest
+  - fact_key
 
 slots:
   department:
@@ -41,6 +42,11 @@ slots:
     mappings:
       - type: from_entity
         entity: interest
+  fact_key:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: fact_key
   user_name:
     type: text
     mappings:
@@ -89,6 +95,9 @@ responses:
   utter_ask_interest:
     - text: "What are your main interests? For example: technology, science, business, healthcare, law, international affairs, etc."
 
+  utter_ask_clarify:
+    - text: "I'm not sure I understood. Could you clarify your question or choose an option?"
+
 session_config:
   session_expiration_time: 60
   carry_over_slots_to_new_session: true
@@ -120,3 +129,5 @@ actions:
   - action_get_extracurriculars
   - action_get_faq
   - action_fallback
+  - action_get_department_fact
+  - action_disambiguate_intent

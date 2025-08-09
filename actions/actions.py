@@ -17,6 +17,8 @@ from sentence_transformers import SentenceTransformer
 import faiss
 import numpy as np
 from numpy.linalg import norm
+from rank_bm25 import BM25Okapi
+from constants import DATA_VERSION, RETRIEVAL_SIM_THRESHOLD
 
 # Load the model and knowledge base
 model = SentenceTransformer("all-mpnet-base-v2")
@@ -74,7 +76,7 @@ personality_embeddings = model.encode(personality_keys)
 personality_index = faiss.IndexFlatL2(len(personality_embeddings[0]))
 personality_index.add(np.array(personality_embeddings))
 
-def get_similar_answers(index, texts, user_emb, top_k=3, similarity_threshold=0.3):
+def get_similar_answers(index, texts, user_emb, user_query_text: str = "", top_k: int = 8, similarity_threshold: float = RETRIEVAL_SIM_THRESHOLD):
     D, I = index.search(np.array([user_emb]), k=top_k)
     results = []
     for dist, idx in zip(D[0], I[0]):
@@ -83,7 +85,24 @@ def get_similar_answers(index, texts, user_emb, top_k=3, similarity_threshold=0.
         similarity = 1 / (1 + dist)
         if similarity >= similarity_threshold:
             results.append({"text": texts[idx], "similarity": round(similarity, 3)})
-    return sorted(results, key=lambda x: x["similarity"], reverse=True)
+    results = sorted(results, key=lambda x: x["similarity"], reverse=True)
+    # Second-stage rerank using BM25/token overlap on the top_k list
+    if not results or not user_query_text:
+        return results
+    corpus = [r["text"] for r in results]
+    bm25 = BM25Okapi([c.split() for c in corpus])
+    scores = bm25.get_scores(user_query_text.split())
+    # Combine normalized BM25 score with embedding similarity (simple sum after min-max on scores)
+    if np.max(scores) > np.min(scores):
+        s_min, s_max = float(np.min(scores)), float(np.max(scores))
+        norm_scores = [(float(s) - s_min) / (s_max - s_min) for s in scores]
+    else:
+        norm_scores = [0.0 for _ in scores]
+    combined = []
+    for r, bm25_s in zip(results, norm_scores):
+        combined.append({"text": r["text"], "similarity": r["similarity"], "combined": r["similarity"] + bm25_s})
+    combined.sort(key=lambda x: x["combined"], reverse=True)
+    return combined
 
 def find_department_info(department_name):
     """Find department information from the JSON data"""
@@ -362,7 +381,7 @@ class ActionGetDepartmentInfo(Action):
         if dept_info:
             user_emb = model.encode(user_msg)
             answer = synthesize_answer(dept_info, user_msg, user_emb)
-            dispatcher.utter_message(text=answer)
+            dispatcher.utter_message(text=f"{answer}\n\n(Last updated: {DATA_VERSION})")
         else:
             dispatcher.utter_message(text=f"Sorry, I couldn't find information about {department}. Please try asking about a specific department like Computer Engineering, Law, Pharmacy, etc.")
         
@@ -387,7 +406,7 @@ class ActionGetCareerOutcomes(Action):
         if dept_info:
             user_emb = model.encode(user_msg)
             answer = synthesize_answer(dept_info, user_msg, user_emb)
-            dispatcher.utter_message(text=answer)
+            dispatcher.utter_message(text=f"{answer}\n\n(Last updated: {DATA_VERSION})")
         else:
             dispatcher.utter_message(text=f"Sorry, I couldn't find career information for {department}.")
         
@@ -412,7 +431,7 @@ class ActionGetCoursesSubjects(Action):
         if dept_info:
             user_emb = model.encode(user_msg)
             answer = synthesize_answer(dept_info, user_msg, user_emb)
-            dispatcher.utter_message(text=answer)
+            dispatcher.utter_message(text=f"{answer}\n\n(Last updated: {DATA_VERSION})")
         else:
             dispatcher.utter_message(text=f"Sorry, I couldn't find course information for {department}.")
         
@@ -437,7 +456,7 @@ class ActionGetRequirements(Action):
         if dept_info:
             user_emb = model.encode(user_msg)
             answer = synthesize_answer(dept_info, user_msg, user_emb)
-            dispatcher.utter_message(text=answer)
+            dispatcher.utter_message(text=f"{answer}\n\n(Last updated: {DATA_VERSION})")
         else:
             dispatcher.utter_message(text=f"Sorry, I couldn't find requirements for {department}.")
         
@@ -462,7 +481,7 @@ class ActionGetInternships(Action):
         if dept_info:
             user_emb = model.encode(user_msg)
             answer = synthesize_answer(dept_info, user_msg, user_emb)
-            dispatcher.utter_message(text=answer)
+            dispatcher.utter_message(text=f"{answer}\n\n(Last updated: {DATA_VERSION})")
         else:
             dispatcher.utter_message(text=f"Sorry, I couldn't find internship information for {department}.")
         
@@ -487,7 +506,7 @@ class ActionGetGraduation(Action):
         if dept_info:
             user_emb = model.encode(user_msg)
             answer = synthesize_answer(dept_info, user_msg, user_emb)
-            dispatcher.utter_message(text=answer)
+            dispatcher.utter_message(text=f"{answer}\n\n(Last updated: {DATA_VERSION})")
         else:
             dispatcher.utter_message(text=f"Sorry, I couldn't find graduation information for {department}.")
         
@@ -512,7 +531,7 @@ class ActionGetElectives(Action):
         if dept_info:
             user_emb = model.encode(user_msg)
             answer = synthesize_answer(dept_info, user_msg, user_emb)
-            dispatcher.utter_message(text=answer)
+            dispatcher.utter_message(text=f"{answer}\n\n(Last updated: {DATA_VERSION})")
         else:
             dispatcher.utter_message(text=f"Sorry, I couldn't find elective information for {department}.")
         
@@ -657,7 +676,7 @@ class ActionGetFaq(Action):
                 answer = f"❓ **Frequently Asked Questions about {department}:**\n\n"
                 for i, faq in enumerate(faq_data[:3], 1):
                     answer += f"{i}. **Q:** {faq.get('q', '')} **A:** {faq.get('a', '')}\n\n"
-                dispatcher.utter_message(text=answer)
+                dispatcher.utter_message(text=f"{answer}\n\n(Last updated: {DATA_VERSION})")
             else:
                 dispatcher.utter_message(text=f"❓ **General FAQ for {department}:**\n\n1. **Q:** How do I apply? **A:** Contact the department directly.\n\n2. **Q:** What are the requirements? **A:** Check the department's admission criteria.\n\n3. **Q:** Are there internships? **A:** Most departments offer internship opportunities.")
         else:
@@ -793,12 +812,74 @@ class ActionFallback(Action):
         user_emb = model.encode(user_msg)
         
         # Try to find relevant information from handbook
-        results = get_similar_answers(handbook_index, handbook_texts, user_emb, top_k=1)
+        results = get_similar_answers(handbook_index, handbook_texts, user_emb, user_query_text=user_msg, top_k=8)
         
         if results:
-            answer = f"🤔 I'm not sure I understood exactly, but here's some related information:\n\n{results[0]['text'][:200]}..."
+            top_text = results[0]["text"] if isinstance(results[0], dict) else results[0][0]
+            answer = f"🤔 I'm not sure I understood exactly, but here's some related information:\n\n{top_text[:200]}...\n\n(Last updated: {DATA_VERSION})"
             dispatcher.utter_message(text=answer)
         else:
-            dispatcher.utter_message(text="I'm not sure I understood. Could you rephrase your question about TIU departments? I can help with information about programs, requirements, careers, and more!")
+            dispatcher.utter_message(response="utter_ask_clarify")
         
+        return []
+
+
+class ActionGetDepartmentFact(Action):
+    def name(self) -> Text:
+        return "action_get_department_fact"
+
+    def run(self, dispatcher: CollectingDispatcher, tracker: Tracker, domain: Dict[Text, Any]) -> List[Dict[Text, Any]]:
+        department = tracker.get_slot("department")
+        fact_key = tracker.get_slot("fact_key") or ""
+        if not department:
+            dispatcher.utter_message(text="Which department?")
+            return []
+        info = find_department_info(department)
+        if not info:
+            dispatcher.utter_message(text=f"No exact data for {department}.")
+            return []
+
+        key_map = {
+            "tuition": "tuition",
+            "requirements": "requirements",
+            "language": "language",
+            "duration": "duration",
+            "location": "location",
+            "contact": "contact",
+        }
+        field = key_map.get(fact_key, fact_key)
+        value = info.get(field)
+        if not value:
+            dispatcher.utter_message(text=f"{department} — {fact_key}: Not available in source data.\n\n(Last updated: {DATA_VERSION})")
+            return []
+
+        templates = {
+            "tuition": "💳 Tuition for {dept}: {val}",
+            "requirements": "📋 Admission requirements for {dept}: {val}",
+            "language": "🗣️ Instruction language for {dept}: {val}",
+            "duration": "⏳ Program duration for {dept}: {val}",
+            "location": "📍 Location for {dept}: {val}",
+            "contact": "☎️ Contact for {dept}: {val}",
+        }
+        template = templates.get(fact_key, "{dept}: {val}")
+        dispatcher.utter_message(text=f"{template.format(dept=info.get('department', department), val=value)}\n\n(Last updated: {DATA_VERSION})")
+        return []
+
+
+class ActionDisambiguateIntent(Action):
+    def name(self) -> Text:
+        return "action_disambiguate_intent"
+
+    def run(self, dispatcher: CollectingDispatcher, tracker: Tracker, domain: Dict[Text, Any]) -> List[Dict[Text, Any]]:
+        ranking = tracker.latest_message.get("intent_ranking", []) or []
+        if len(ranking) < 2:
+            # default to fallback
+            dispatcher.utter_message(response="utter_ask_clarify")
+            return []
+        top1, top2 = ranking[0], ranking[1]
+        if top1.get("confidence", 0.0) >= 0.5 and top2.get("confidence", 0.0) >= 0.5 and abs(top1["confidence"] - top2["confidence"]) <= 0.05:
+            a, b = top1.get("name", "option A"), top2.get("name", "option B")
+            dispatcher.utter_message(text=f"Did you mean {a} or {b}?", buttons=[{"title": a, "payload": f"/{a}"}, {"title": b, "payload": f"/{b}"}])
+            return []
+        dispatcher.utter_message(response="utter_ask_clarify")
         return []

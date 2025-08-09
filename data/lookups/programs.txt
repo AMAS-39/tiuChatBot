@@ -1,0 +1,7 @@
+Undergraduate
+Bachelor
+Master
+MSc
+PhD
+Diploma
+

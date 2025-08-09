@@ -11,6 +11,7 @@ assistant_id: 20250708-191113-open-acacia
 language: en
 
 pipeline:
+  - name: nlp.ckb_component.CkbPreNormalizer  # custom pre-tokenization normalizer
   - name: WhitespaceTokenizer
   - name: RegexFeaturizer
   - name: LexicalSyntacticFeaturizer
@@ -23,14 +24,20 @@ pipeline:
     epochs: 100
   - name: EntitySynonymMapper
   - name: ResponseSelector
-    epochs: 100
+    retrieval_intent: faq
+    ranking_length: 5
+    epochs: 80
+  - name: ResponseSelector
+    retrieval_intent: chitchat
+    ranking_length: 5
+    epochs: 80
   - name: FallbackClassifier
-    threshold: 0.3
+    threshold: 0.75
     ambiguity_threshold: 0.1
 
 policies:
   - name: RulePolicy
-    core_fallback_threshold: 0.3
+    core_fallback_threshold: 0.4
     core_fallback_action_name: action_fallback
     enable_fallback_prediction: true
   - name: MemoizationPolicy

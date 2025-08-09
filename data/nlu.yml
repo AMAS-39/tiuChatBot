@@ -138,6 +138,8 @@ nlu:
       - I want to know about Computer Science
       - Tell me about Technology
       - What is Tech like?
+      - چ پەیوەندییەکانی [Law](department) لەم ساڵە؟
+      - هەواڵی [Pharmacy](department) چییە؟
 
   - intent: ask_career_outcomes
     examples: |
@@ -226,6 +228,8 @@ nlu:
       - What are the admission criteria?
       - What grades do I need?
       - What documents are required?
+      - پێویستەکان چییە؟
+      - چ سندۆکی پێویستە؟
 
   - intent: ask_internships
     examples: |
@@ -499,3 +503,5 @@ nlu:
 entities:
   - department
   - interest
+  - fact_key
+  - fact_key

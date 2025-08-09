@@ -1,0 +1,10 @@
+version: "3.1"
+stories:
+  - story: VIP fact route for requirements
+    steps:
+      - intent: ask_requirements
+        entities:
+          - department: "Law"
+      - action: action_get_department_fact
+
+

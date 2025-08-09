@@ -1,0 +1,16 @@
+version: "3.1"
+nlu:
+  - intent: provide_scores
+    examples: |
+      - My grade is 85%
+      - I have 72 percent
+      - IELTS 6.5
+      - My IELTS score is 7
+      - TOEFL: 95
+      - I scored 88 in 2024
+      - My phone is +964 750 123 4567
+      - Contact me at 0750-123-4567
+      - Email me at student@example.com
+      - My email is test.user+tiu@domain.co
+
+
